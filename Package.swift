@@ -1,8 +1,8 @@
 // swift-tools-version:5.3
 import PackageDescription
 
-let version = "2.14.1"
-let checksum = "5f35b92c0b32124b258da5cef76498d8d0d174b9a766113f5f6cb9d3f45bef46"
+let version = "2.14.2"
+let checksum = "3fa693048cd9f5e7a21927c3e9be669d3c86112ddaf029844e46256f856a20ce"
 
 let package = Package(
     name: "RainbowSDK",
